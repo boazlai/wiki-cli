@@ -1,7 +1,6 @@
 {
-  "name": "wiki-cli",
+  "name": "@boazlai/wiki-cli",
   "version": "0.1.0",
-  "private": true,
   "description": "Command-line tool for pushing, pulling and linting a Wiki.js wiki from a local directory of markdown files",
   "license": "AGPL-3.0-only",
   "type": "module",
@@ -9,13 +8,26 @@
     "wiki": "dist/cli.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "GLOSSARY.md"
   ],
   "engines": {
     "node": ">=20"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boazlai/wiki-cli.git"
+  },
+  "homepage": "https://github.com/boazlai/wiki-cli#readme",
+  "bugs": {
+    "url": "https://github.com/boazlai/wiki-cli/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run"
   },

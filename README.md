@@ -13,6 +13,14 @@ It talks to the wiki's REST API (`/_api`) with a personal access token, renders 
 ## Install
 
 ```sh
+npm install -g @boazlai/wiki-cli   # puts `wiki` on your PATH
+```
+
+The unscoped `wiki-cli` on npm is an unrelated package — use the `@boazlai` scope.
+
+From a checkout instead:
+
+```sh
 npm install
 npm run build      # bundles dist/cli.js
 npm link           # puts `wiki` on your PATH
