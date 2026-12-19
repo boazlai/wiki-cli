@@ -1,0 +1,51 @@
+{
+  "name": "wiki-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Command-line tool for pushing, pulling and linting a Wiki.js wiki from a local directory of markdown files",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "wiki": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@twemoji/api": "17.0.2",
+    "es-toolkit": "1.53.2",
+    "highlight.js": "11.12.0",
+    "markdown-it": "15.0.3",
+    "markdown-it-abbr": "2.0.0",
+    "markdown-it-attrs": "5.0.1",
+    "markdown-it-decorate": "1.2.2",
+    "markdown-it-deflist": "4.0.0",
+    "markdown-it-emoji": "3.1.0",
+    "markdown-it-expand-tabs": "1.0.13",
+    "markdown-it-footnote": "4.0.0",
+    "markdown-it-mark": "4.0.0",
+    "markdown-it-mdc": "0.2.12",
+    "markdown-it-multimd-table": "4.2.3",
+    "markdown-it-sub": "2.0.0",
+    "markdown-it-sup": "2.0.0",
+    "markdown-it-task-lists": "2.1.1",
+    "yaml": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "overrides": {
+    "markdown-it": "15.0.3"
+  }
+}
